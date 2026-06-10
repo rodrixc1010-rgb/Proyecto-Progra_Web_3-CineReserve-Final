@@ -1,0 +1,80 @@
+.reportes-container {
+  min-height: calc(100vh - 70px);
+  background-color: #121212;
+  padding: 40px 20px;
+  color: white;
+}
+
+.reportes-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.reportes-header h2 {
+  color: #e50914;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.reportes-header p {
+  color: #888;
+  font-size: 1.1rem;
+}
+
+/* --- ESTILO NUEVO PARA EL BOTÓN PDF --- */
+.btn-exportar-pdf {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 15px;
+  box-shadow: 0 4px 15px rgba(229, 9, 20, 0.4);
+}
+
+.btn-exportar-pdf:hover {
+  background-color: #b20710;
+  transform: translateY(-3px);
+}
+/* -------------------------------------- */
+
+.graficos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.grafico-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.grafico-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(229, 9, 20, 0.3);
+}
+
+.grafico-card h3 {
+  text-align: center;
+  color: #dddddd;
+  margin-bottom: 30px;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.grafico-wrapper {
+  height: 350px;
+  width: 100%;
+}

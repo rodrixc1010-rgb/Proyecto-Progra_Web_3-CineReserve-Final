@@ -1,0 +1,35 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+:root {
+  --bg-principal: #f4f4f9;
+  --bg-tarjetas: #ffffff;
+  --texto-principal: #222222;
+  --texto-secundario: #666666;
+  --borde: #dddddd;
+}
+
+[data-theme="dark"] {
+  --bg-principal: #0f0f0f;
+  --bg-tarjetas: #1a1a1a;
+  --texto-principal: #ffffff;
+  --texto-secundario: #aaaaaa;
+  --borde: #333333;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-principal);
+  color: var(--texto-principal);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.card-pelicula,
+.card-snack {
+  background-color: var(--bg-tarjetas) !important;
+  color: var(--texto-principal) !important;
+  border-color: var(--borde) !important;
+}

@@ -1,0 +1,170 @@
+.login-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(5px);
+}
+
+.btn-cerrar-login {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: #aaaaaa;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.btn-cerrar-login:hover {
+  color: #e50914;
+}
+
+.login-glass-card {
+  position: relative;
+  background: rgba(20, 20, 20, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8);
+  width: 90%;
+  max-width: 420px;
+  max-height: 90vh;
+  overflow-y: auto;
+  text-align: center;
+  color: white;
+  animation: subirAparecer 0.4s ease-out;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+/* Títulos */
+.login-title {
+  font-size: 2rem;
+  margin-bottom: 5px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.login-title span {
+  color: #e50914;
+}
+
+.login-subtitle {
+  color: #aaaaaa;
+  font-size: 0.9rem;
+  margin-bottom: 30px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: #cccccc;
+  font-weight: 500;
+}
+
+.input-dark {
+  width: 100%;
+  padding: 14px 15px;
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.input-dark:focus {
+  border-color: #e50914;
+  box-shadow: 0 0 12px rgba(229, 9, 20, 0.4);
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.captcha-real-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+  transform: scale(0.95);
+}
+
+.btn-ingresar {
+  width: 100%;
+  padding: 15px;
+  background-color: #e50914;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn-ingresar:hover {
+  background-color: #b20710;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(229, 9, 20, 0.5);
+}
+
+.login-footer {
+  margin-top: 25px;
+  text-align: center;
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+.link-registro {
+  color: #e50914;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  margin-left: 5px;
+}
+
+.link-registro:hover {
+  color: #ff4d4d;
+  text-decoration: underline;
+}
+
+@keyframes subirAparecer {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .login-glass-card {
+    padding: 25px 15px;
+  }
+
+  .login-title {
+    font-size: 1.5rem;
+  }
+
+  .captcha-real-container {
+    transform: scale(0.85);
+  }
+}

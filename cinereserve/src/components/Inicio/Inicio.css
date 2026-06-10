@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+}
+.inicio-container {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 0 50px;
+  margin: 0;
+  overflow: hidden;
+}
+
+.video-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.capa-oscura {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.9) 0%,
+    rgba(0, 0, 0, 0.3) 100%
+  );
+  z-index: -1;
+}
+
+.hero-content {
+  max-width: 800px;
+  z-index: 1;
+  animation: aparecerDesdeIzquierda 1.2s ease-out;
+}
+
+.hero-title {
+  font-size: 5rem;
+  font-weight: 900;
+  color: #ffffff;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  line-height: 1.1;
+  text-shadow: 2px 2px 15px rgba(0, 0, 0, 0.8);
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  color: #dddddd;
+  margin-bottom: 40px;
+  line-height: 1.6;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.btn-primario {
+  padding: 16px 45px;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  background-color: #e50914;
+  color: white;
+  box-shadow: 0 4px 15px rgba(229, 9, 20, 0.5);
+  display: inline-block;
+  border: none;
+}
+
+.btn-primario:hover {
+  background-color: #b20710;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(229, 9, 20, 0.7);
+}
+
+@keyframes aparecerDesdeIzquierda {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .inicio-container {
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .capa-oscura {
+    background: rgba(0, 0, 0, 0.7);
+  }
+
+  .hero-title {
+    font-size: 3.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .btn-primario {
+    width: 80%;
+    text-align: center;
+  }
+}
